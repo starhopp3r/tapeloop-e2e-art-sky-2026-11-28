@@ -1,0 +1,24 @@
+# Silicon art written by TapeLoop (ADR 0013): a cover macro, so cells can be placed under it,
+# with obstructions on met4 over the art, so routing keeps out and power stripes pass by.
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+UNITS
+  DATABASE MICRONS 1000 ;
+END UNITS
+
+MACRO tt_um_starhopp3r_counter_sky_art
+  CLASS COVER ;
+  FOREIGN tt_um_starhopp3r_counter_sky_art 0 0 ;
+  ORIGIN 0 0 ;
+  SIZE 133.770 BY 100.450 ;
+  SYMMETRY X Y ;
+  OBS
+    LAYER met4 ;
+      RECT 14.700 18.620 42.630 79.380 ;
+      RECT 49.490 18.620 79.380 79.380 ;
+      RECT 88.200 16.660 120.540 79.380 ;
+  END
+END tt_um_starhopp3r_counter_sky_art
+
+END LIBRARY

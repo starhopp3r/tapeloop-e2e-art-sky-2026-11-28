@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "template": "sky",
+  "pdk": "sky130A",
+  "createdFrom": {
+    "repository": "https://github.com/TinyTapeout/ttsky-verilog-template",
+    "commit": "a42e6662fab316e93b4e26399e21d41664a460b7",
+    "shuttle": "ttsky26d"
+  },
+  "createdAt": "2026-11-25T04:16:23.304Z",
+  "baseline": {
+    "src": "d11f62b1d4bac7e8"
+  },
+  "art": [
+    {
+      "cell": "tt_um_starhopp3r_counter_sky_art",
+      "instance": "art_0",
+      "image": {
+        "name": "test.png",
+        "sha256": "f0ab5417c6faa5e732f5827c7be74fc7f48263a94f0a316a88aa1ee5fb6cd2b1",
+        "kept": "macros/tt_um_starhopp3r_counter_sky_art.source.png"
+      },
+      "conversion": {
+        "threshold": 128,
+        "invert": false,
+        "dither": false,
+        "square": 0.49
+      },
+      "placement": {
+        "x": 13.615,
+        "y": 0.835,
+        "columns": 273,
+        "angle": 0,
+        "fit": "whole"
+      },
+      "pillow": "13.0.0",
+      "applied": "2026-11-27T16:00:30.156Z",
+      "files": [
+        {
+          "path": "macros/tt_um_starhopp3r_counter_sky_art.gds",
+          "sha256": "d3f70abcce5e8a7ad8322a5ec0d225c03bb27fbc53a3c053cb490b8c3d19105f"
+        },
+        {
+          "path": "macros/tt_um_starhopp3r_counter_sky_art.lef",
+          "sha256": "2c56a2fe7c647e558bbea9e0caf9750884dcb8d318725205b0db4cbd77cbbd4b"
+        },
+        {
+          "path": "test/tt_um_starhopp3r_counter_sky_art_blackbox.v",
+          "sha256": "ac9f185f3383f98b05336a92c330f1e88f62f9e6a832b89b229288b35dddf844"
+        },
+        {
+          "path": "macros/tt_um_starhopp3r_counter_sky_art.source.png",
+          "sha256": "f0ab5417c6faa5e732f5827c7be74fc7f48263a94f0a316a88aa1ee5fb6cd2b1"
+        }
+      ],
+      "insertions": [
+        {
+          "path": "src/config.json",
+          "text": "  \"//\": \"Silicon art, added by TapeLoop's /chip-art: the art's macro, and its cell named in IGNORE_DISCONNECTED_MODULES (it has no power pins).\",\n  \"MACROS\": {\n    \"tt_um_starhopp3r_counter_sky_art\": {\n      \"instances\": {\n        \"art_0\": {\n          \"location\": [13.615, 0.835],\n          \"orientation\": \"N\"\n        }\n      },\n      \"gds\": [\"dir::../macros/tt_um_starhopp3r_counter_sky_art.gds\"],\n      \"lef\": [\"dir::../macros/tt_um_starhopp3r_counter_sky_art.lef\"]\n    }\n  },\n  \"IGNORE_DISCONNECTED_MODULES\": [\"tt_um_starhopp3r_counter_sky_art\"],\n\n"
+        },
+        {
+          "path": "src/project.v",
+          "text": "// Silicon art, added by TapeLoop's /chip-art: the art's macro, which has no logic.\n(* blackbox *) (* keep *)\nmodule tt_um_starhopp3r_counter_sky_art ();\nendmodule\n\n"
+        },
+        {
+          "path": "src/project.v",
+          "text": "\n    // Silicon art, added by TapeLoop's /chip-art.\n    (* keep *)\n    tt_um_starhopp3r_counter_sky_art art_0 ();\n"
+        },
+        {
+          "path": "test/Makefile",
+          "text": "VERILOG_SOURCES += $(PWD)/tt_um_starhopp3r_counter_sky_art_blackbox.v\n"
+        }
+      ],
+      "manual": []
+    }
+  ]
+}
