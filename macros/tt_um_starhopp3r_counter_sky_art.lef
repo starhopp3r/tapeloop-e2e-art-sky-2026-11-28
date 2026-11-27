@@ -11,13 +11,13 @@ MACRO tt_um_starhopp3r_counter_sky_art
   CLASS COVER ;
   FOREIGN tt_um_starhopp3r_counter_sky_art 0 0 ;
   ORIGIN 0 0 ;
-  SIZE 133.770 BY 100.450 ;
+  SIZE 141.120 BY 105.840 ;
   SYMMETRY X Y ;
   OBS
     LAYER met4 ;
-      RECT 14.700 18.620 42.630 79.380 ;
-      RECT 49.490 18.620 79.380 79.380 ;
-      RECT 88.200 16.660 120.540 79.380 ;
+      RECT 15.190 19.600 46.060 83.790 ;
+      RECT 53.410 19.600 83.790 83.790 ;
+      RECT 92.120 17.640 123.480 83.790 ;
   END
 END tt_um_starhopp3r_counter_sky_art
 

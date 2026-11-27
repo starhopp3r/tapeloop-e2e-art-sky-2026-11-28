@@ -27,22 +27,22 @@
         "square": 0.49
       },
       "placement": {
-        "x": 13.615,
-        "y": 0.835,
-        "columns": 273,
+        "x": 9.94,
+        "y": 0.64,
+        "columns": 288,
         "angle": 0,
         "fit": "whole"
       },
       "pillow": "13.0.0",
-      "applied": "2026-11-27T16:00:30.156Z",
+      "applied": "2026-11-27T16:24:56.257Z",
       "files": [
         {
           "path": "macros/tt_um_starhopp3r_counter_sky_art.gds",
-          "sha256": "d3f70abcce5e8a7ad8322a5ec0d225c03bb27fbc53a3c053cb490b8c3d19105f"
+          "sha256": "7bafbec56bab9f00e969e8577d8b7fe81cb70aafddb695e40b6c94c959633d7d"
         },
         {
           "path": "macros/tt_um_starhopp3r_counter_sky_art.lef",
-          "sha256": "2c56a2fe7c647e558bbea9e0caf9750884dcb8d318725205b0db4cbd77cbbd4b"
+          "sha256": "ff1d2402ad79ea13f33749a10cd084054b5273266d98b90498425d76a7d608e5"
         },
         {
           "path": "test/tt_um_starhopp3r_counter_sky_art_blackbox.v",
@@ -56,7 +56,7 @@
       "insertions": [
         {
           "path": "src/config.json",
-          "text": "  \"//\": \"Silicon art, added by TapeLoop's /chip-art: the art's macro, and its cell named in IGNORE_DISCONNECTED_MODULES (it has no power pins).\",\n  \"MACROS\": {\n    \"tt_um_starhopp3r_counter_sky_art\": {\n      \"instances\": {\n        \"art_0\": {\n          \"location\": [13.615, 0.835],\n          \"orientation\": \"N\"\n        }\n      },\n      \"gds\": [\"dir::../macros/tt_um_starhopp3r_counter_sky_art.gds\"],\n      \"lef\": [\"dir::../macros/tt_um_starhopp3r_counter_sky_art.lef\"]\n    }\n  },\n  \"IGNORE_DISCONNECTED_MODULES\": [\"tt_um_starhopp3r_counter_sky_art\"],\n\n"
+          "text": "  \"//\": \"Silicon art, added by TapeLoop's /chip-art: the art's macro, and its cell named in IGNORE_DISCONNECTED_MODULES (it has no power pins).\",\n  \"MACROS\": {\n    \"tt_um_starhopp3r_counter_sky_art\": {\n      \"instances\": {\n        \"art_0\": {\n          \"location\": [9.94, 0.64],\n          \"orientation\": \"N\"\n        }\n      },\n      \"gds\": [\"dir::../macros/tt_um_starhopp3r_counter_sky_art.gds\"],\n      \"lef\": [\"dir::../macros/tt_um_starhopp3r_counter_sky_art.lef\"]\n    }\n  },\n  \"IGNORE_DISCONNECTED_MODULES\": [\"tt_um_starhopp3r_counter_sky_art\"],\n\n"
         },
         {
           "path": "src/project.v",
